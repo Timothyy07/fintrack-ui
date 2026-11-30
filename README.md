@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinTrack
 
 FinTrack adalah antarmuka frontend untuk pengelolaan keuangan pribadi. Project ini berfokus pada tampilan, navigasi, dan interaksi visual setiap fitur.
@@ -100,3 +101,6 @@ npm run build
 ```
 
 Project ini hanya memerlukan server pengembangan Next.js. Tidak ada skrip backend atau migrasi database yang perlu dijalankan.
+=======
+# fintrack-ui
+>>>>>>> 22a3b8c1f7d509f3d844b4de64118aa51d1ac8ce
